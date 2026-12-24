@@ -1,0 +1,4 @@
+Python is a programming language.
+I am learning Python.
+File handling is useful.
+This is Week 3 of my internship.
